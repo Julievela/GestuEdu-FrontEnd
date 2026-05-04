@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Iniciar Sesión - GESTUEDU</title>
+    <link rel="stylesheet" href="login.css">
+</head>
+<body>
+
+    <section class="contenedor-login">
+        <div class="login-caja">
+            <h2>Iniciar Sesión</h2>
+            <p class="subtitulo">Accede a tu cuenta de <strong>GESTUEDU</strong></p>
+
+            <form action="dashboard.html" method="post">
+                <div class="campo">
+                    <label for="correo">Correo Electrónico</label>
+                    <input type="email" id="correo" name="correo" placeholder="ejemplo@correo.com" required>
+                </div>
+
+                <div class="campo">
+                    <label for="clave">Contraseña</label>
+                    <input type="password" id="clave" name="clave" placeholder="••••••••" required>
+                </div>
+
+                <button type="submit" class="btn-login">Ingresar</button>
+
+                <p class="enlace">
+                    ¿No tienes cuenta? 
+                    <a href="forms.html">Regístrate aquí</a>
+                </p>
+            </form>
+        </div>
+    </section>
+
+</body>
+</html>

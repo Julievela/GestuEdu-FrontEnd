@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Consulta de Calificaciones - GESTUEDU</title>
+  <link rel="stylesheet" href="notas.css">
+</head>
+
+<body>
+
+  <!-- CABECERA -->
+  <header>
+  <img src="logo.png" alt="Logo GESTUEDU" height="40">
+  <nav>
+    <a href="index.html" class="btn-azul">Inicio</a>
+    <a href="notas.html" class="btn-azul">Módulos</a>
+    <a href="conocenos.html" class="btn-azul">Conócenos</a>
+    <a href="contacto.html" class="btn-azul">Contacto</a>
+  </nav>
+  <div class="user">
+    <a href="login.html" class="btn-azul" style="text-decoration: none;">Iniciar Sesión</a>
+  </div>
+</header>
+
+  <!-- CONTENIDO PRINCIPAL -->
+  <div class="container">
+    <div class="section-title">Consulta de calificaciones</div>
+
+    <button class="selector">Selector de período ▼</button>
+
+    <!-- NUEVA BARRA DE INFORMACIÓN -->
+    <div class="barra-informacion">
+      <span>Año: 2025</span>
+      <span>Período: 1</span>
+      <span>Estudiante: Ana Juliana López Pérez</span>
+      <span>Promedio general: <span class="promedio">3.4</span></span>
+    </div>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Asignatura</th>
+          <th>Nota</th>
+          <th>Estado</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Matemáticas</td>
+          <td>4.5</td>
+          <td class="estado"><span class="verde"></span> Aprobado</td>
+        </tr>
+        <tr>
+          <td>Ciencias Naturales</td>
+          <td>3.2</td>
+          <td class="estado"><span class="amarillo"></span> En riesgo</td>
+        </tr>
+        <tr>
+          <td>Lengua Castellana</td>
+          <td>2.4</td>
+          <td class="estado"><span class="rojo"></span> Bajo rendimiento</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="resumen">
+      <div class="resalt"><strong>Resumen de rendimiento del período</strong></div><br>
+      Promedio general: 3.4<br>
+      Nivel de desempeño: Básico<br>
+      <div class="grafico">📊 Ver gráfico comparativo de períodos</div>
+    </div>
+
+    <div class="medidor">
+      <h3>Medidor de rendimiento académico</h3>
+      <p>
+        <strong>3.0 - 3.9: Básico</strong><br>
+        El nivel actual es <strong>básico</strong>. Acompaña a tu hijo(a) en el refuerzo de sus hábitos de estudio para seguir mejorando.
+      </p>
+    </div>
+  </div>
+
+  <footer>
+    © 2025 GESTUEDU — Plataforma de gestión escolar. <br>
+    Desarrollado en el SENA - Tecnología en análisis y desarrollo de software. | Política de privacidad
+  </footer>
+
+</body>
+</html>
